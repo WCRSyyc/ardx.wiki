@@ -12,7 +12,7 @@ Different values of [resistor](https://en.wikipedia.org/wiki/Resistor) can look 
 The body colour can be ignored.  Only the cylindrical bands need to be considered to determine the value.
 
 ### The standard resistor colour code table:
-| Colour | Digit<br><center>1</center> | Digit<br>2 | Digit<br>3* | Multiplier | Tolerance | Temperature<br>Coefficient | Failure<br>Rate    |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Colour&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Digit<br><center>1</center> | Digit<br>2 | Digit<br>3* | Multiplier | Tolerance | Temperature<br>Coefficient | Failure<br>Rate    |
 | :---------- | :---- | :---- | :---- | :--------- | :-------- | :---------- | :------ |
 | ![none](https://wcrsyyc.github.io/ardx/img/none-block.gif) None       |   |   |   |       | ±20% (M) |||
 | ![silver](https://wcrsyyc.github.io/ardx/img/silver-block.gif) Silver |   |   |   | x0.01 | ±10% (K) |||
