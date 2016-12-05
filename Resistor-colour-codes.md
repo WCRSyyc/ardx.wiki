@@ -14,19 +14,19 @@ The body colour can be ignored.  Only the cylindrical bands need to be considere
 ### The standard resistor colour code table:
 | Colour | Digit<br><center>1</center> | Digit<br>2 | Digit<br>3* | Multiplier | Tolerance | Temperature<br>Coefficient | Failure<br>Rate    |
 | :---------- | :---- | :---- | :---- | :--------- | :-------- | :---------- | :------ |
-| ![none](https://wcrsyyc.github.io/ardx/img/none-block.gif)None       |   |   |   |       | ±20% (M) |||
-| ![silver](https://wcrsyyc.github.io/ardx/img/silver-block.gif)Silver |   |   |   | x0.01 | ±10% (K) |||
-| ![gold](https://wcrsyyc.github.io/ardx/img/gold-block.gif)Gold       |   |   |   | x0.1  | ±2% (J)  |||
-| ![black](https://wcrsyyc.github.io/ardx/img/black-block.gif)Black    | 0 | 0 | 0 | x10<sup>0</sup> ||||
-| ![brown](https://wcrsyyc.github.io/ardx/img/brown-block.gif)Brown    | 1 | 1 | 1 | x10<sup>1</sup> | ±1% (F) | 100 ppm/K | 1%     |
-| ![red](https://wcrsyyc.github.io/ardx/img/red-block.gif)Red          | 2 | 2 | 2 | x10<sup>2</sup> | ±2% (G) | 50 ppm/K  | 0.1%   |
-| ![orange](https://wcrsyyc.github.io/ardx/img/orange-block.gif)Orange | 3 | 3 | 3 | x10<sup>3</sup> | | 15 ppm/K  | 0.01%  |
-| ![yellow](https://wcrsyyc.github.io/ardx/img/yellow-block.gif)Yellow | 4 | 4 | 4 | x10<sup>4</sup> | | 25 ppm/K  | 0.001% |
-| ![green](https://wcrsyyc.github.io/ardx/img/green-block.gif)Green    | 5 | 5 | 5 | x10<sup>5</sup> | ±0.5% (D)  |||
-| ![blue](https://wcrsyyc.github.io/ardx/img/blue-block.gif)Blue       | 6 | 6 | 6 | x10<sup>6</sup> | ±0.25% (C) |||
-| ![violet](https://wcrsyyc.github.io/ardx/img/violet-block.gif)Violet | 7 | 7 | 7 | x10<sup>7</sup> | ±0.1% (B)  |||
-| ![grey](https://wcrsyyc.github.io/ardx/img/grey-block.gif)Grey       | 8 | 8 | 8 | x10<sup>8</sup> | ±0.05% (A) |||
-| ![white](https://wcrsyyc.github.io/ardx/img/white-block.gif)White    | 9 | 9 | 9 | x10<sup>9</sup> ||||
+| ![none](https://wcrsyyc.github.io/ardx/img/none-block.gif) None       |   |   |   |       | ±20% (M) |||
+| ![silver](https://wcrsyyc.github.io/ardx/img/silver-block.gif) Silver |   |   |   | x0.01 | ±10% (K) |||
+| ![gold](https://wcrsyyc.github.io/ardx/img/gold-block.gif) Gold       |   |   |   | x0.1  | ±2% (J)  |||
+| ![black](https://wcrsyyc.github.io/ardx/img/black-block.gif) Black    | 0 | 0 | 0 | x10<sup>0</sup> ||||
+| ![brown](https://wcrsyyc.github.io/ardx/img/brown-block.gif) Brown    | 1 | 1 | 1 | x10<sup>1</sup> | ±1% (F) | 100 ppm/K | 1%     |
+| ![red](https://wcrsyyc.github.io/ardx/img/red-block.gif) Red          | 2 | 2 | 2 | x10<sup>2</sup> | ±2% (G) | 50 ppm/K  | 0.1%   |
+| ![orange](https://wcrsyyc.github.io/ardx/img/orange-block.gif) Orange | 3 | 3 | 3 | x10<sup>3</sup> | | 15 ppm/K  | 0.01%  |
+| ![yellow](https://wcrsyyc.github.io/ardx/img/yellow-block.gif) Yellow | 4 | 4 | 4 | x10<sup>4</sup> | | 25 ppm/K  | 0.001% |
+| ![green](https://wcrsyyc.github.io/ardx/img/green-block.gif) Green    | 5 | 5 | 5 | x10<sup>5</sup> | ±0.5% (D)  |||
+| ![blue](https://wcrsyyc.github.io/ardx/img/blue-block.gif) Blue       | 6 | 6 | 6 | x10<sup>6</sup> | ±0.25% (C) |||
+| ![violet](https://wcrsyyc.github.io/ardx/img/violet-block.gif) Violet | 7 | 7 | 7 | x10<sup>7</sup> | ±0.1% (B)  |||
+| ![grey](https://wcrsyyc.github.io/ardx/img/grey-block.gif) Grey       | 8 | 8 | 8 | x10<sup>8</sup> | ±0.05% (A) |||
+| ![white](https://wcrsyyc.github.io/ardx/img/white-block.gif) White    | 9 | 9 | 9 | x10<sup>9</sup> ||||
 
 _\* 3rd digit - only for 5 or 6 band resistors_
 
