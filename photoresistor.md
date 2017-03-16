@@ -1,4 +1,5 @@
-# light dependent variable resistor
+light dependent variable resistor
+
 ¦ photoresistor ¦ LDR ¦ light dependent resistor ¦ photo cell ¦
 
 * [wikipedia](https://en.wikipedia.org/wiki/Photoresistor)
