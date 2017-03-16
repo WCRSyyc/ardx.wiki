@@ -1,4 +1,3 @@
-# Potentiometer
 ¦ potentiomenter ¦ pot ¦ variable resistor ¦ slider pot ¦ trimmer pot ¦
 
 * [wikipedia](https://en.wikipedia.org/wiki/Potentiometer)
