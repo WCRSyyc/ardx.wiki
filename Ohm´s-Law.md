@@ -1,4 +1,3 @@
-# Ohm´s Law
 Relationship between voltage, current, and resistance in an electric circuit
 
 * [wikipedia](https://en.wikipedia.org/wiki/Ohm%27s_law)
