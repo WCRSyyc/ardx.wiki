@@ -1,5 +1,7 @@
 # Reading Resistor values from the colour bands
 
+### [Learning about types of resistors](https://www.youtube.com/watch?v=rLxWMXNTmGQ)
+
 Different values of [resistor](https://en.wikipedia.org/wiki/Resistor) can look very similar. On the other hand, 2 resistors that are the same value can look quite different. Even when limiting to the [through-hole](https://en.wikipedia.org/wiki/Through-hole_technology) style used for the [ARDX](https://wcrsyyc.github.io/ardx/) kit. Ignoring a lot of [details](https://en.wikipedia.org/wiki/Resistor) that are not important here, a thru-hole, axial lead, resistor is a cylindrical device, often with rounded ends, or dumb-bell shaped, with a wire coming from each end. The main body of the resistor is painted, or coated, to protect the resistor itself, then bands of colour are painted over top.  The colour of the body can vary, but does not have any relation to the value of the resistor.
 
 ![axial resistor with blue body](https://wcrsyyc.github.io/ardx/img/resistor-blue-body.jpg)
