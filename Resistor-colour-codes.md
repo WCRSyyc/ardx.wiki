@@ -48,7 +48,7 @@ _Example: A 1.2KΩ (1200Ω) resistor could be:_
 
 The tolerance band of 4 band resistors is often gold (±5%) or silver (±10%).  Gold and silver are not valid digit band colours, so finding that on the end shows which way to read the bands.
 
-If there are no gold or silver bands, it can be more difficult which direction to read them.  Some manufactures group the colour bands, leaving a slightly larger gap between the multiplier and tolerance.  If there is a gap, the longer group includes the starting digits.
+If there are no gold or silver bands, it can be more difficult to determine which direction to read them.  Some manufactures group the colour bands, leaving a slightly larger gap between the multiplier and tolerance.  If there is a gap, the longer group includes the starting digits.
 
 For 4 and 5 band resistors, the final band is the tolerance.  Only some of the colours are used for tolerance, so if the end band is orange, yellow, or white, it is the first digit, not the tolerance.
 
