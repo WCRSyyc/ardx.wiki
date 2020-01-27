@@ -1,6 +1,6 @@
 # Reading Resistor values from the colour bands
 
-### [Learning about types of resistors](https://www.youtube.com/watch?v=rLxWMXNTmGQ)
+## [Learning about types of resistors](https://www.youtube.com/watch?v=rLxWMXNTmGQ)
 
 Different values of [resistor](https://en.wikipedia.org/wiki/Resistor) can look very similar. On the other hand, 2 resistors that are the same value can look quite different. Even when limiting to the [through-hole](https://en.wikipedia.org/wiki/Through-hole_technology) style used for the [ARDX](https://wcrsyyc.github.io/ardx/) kit. Ignoring a lot of [details](https://en.wikipedia.org/wiki/Resistor) that are not important here, a thru-hole, axial lead, resistor is a cylindrical device, often with rounded ends, or dumb-bell shaped, with a wire coming from each end. The main body of the resistor is painted, or coated, to protect the resistor itself, then bands of colour are painted over top.  The colour of the body can vary, but does not have any relation to the value of the resistor.
 
@@ -13,8 +13,9 @@ Different values of [resistor](https://en.wikipedia.org/wiki/Resistor) can look 
 
 The body colour can be ignored.  Only the cylindrical bands need to be considered to determine the value.
 
-### The standard resistor colour code table:
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Colour&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Digit<br><center>1</center> | Digit<br>2 | Digit<br>3* | Multiplier | Tolerance | Temperature<br>Coefficient | Failure<br>Rate    |
+## The standard resistor colour code table
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Colour&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Digit</br><center>1</center> | Digit</br>2 | Digit</br>3<sup>ǂ</sup> | Multiplier | Tolerance | Temperature</br>Coefficient | Failure</br>Rate    |
 | :---------- | :---- | :---- | :---- | :--------- | :-------- | :---------- | :------ |
 | ![none](https://wcrsyyc.github.io/ardx/img/none-block.gif) None       |   |   |   |       | ±20% (M) |||
 | ![silver](https://wcrsyyc.github.io/ardx/img/silver-block.gif) Silver |   |   |   | x0.01 | ±10% (K) |||
@@ -30,7 +31,7 @@ The body colour can be ignored.  Only the cylindrical bands need to be considere
 | ![grey](https://wcrsyyc.github.io/ardx/img/grey-block.gif) Grey       | 8 | 8 | 8 | x10<sup>8</sup> | ±0.05% (A) |||
 | ![white](https://wcrsyyc.github.io/ardx/img/white-block.gif) White    | 9 | 9 | 9 | x10<sup>9</sup> ||||
 
-_\* 3rd digit - only for 5 or 6 band resistors_
+ǂ _3rd digit - only for 5 or 6 band resistors_
 
 * A 3 band resistor will use 2 digits, a multiplier, and none for the tolerance
 * A 4 band resistor will use 2 digits, a multiplier, and a tolerance
@@ -38,13 +39,14 @@ _\* 3rd digit - only for 5 or 6 band resistors_
 * A 6 band resistor will use 3 digits, a multiplier, a tolerance, and a temperature coefficient
 
 _Example: A 1.2KΩ (1200Ω) resistor could be:_
+
 * 3 bands: brown-red-red = 1 2 x10<sup>2</sup> = 12 * 100, ±20%
 * 4 bands: brown-red-red-gold = 1 2 x10<sup>2</sup>, ±5% = 12 * 100, ±5%
 * 5 bands: brown-red-black-brown-green = 1 2 0 x10<sup>1</sup>, ±0.5% = 120 * 10, ±0.5%
 
 ### [Resistor colour code calculator](http://www.hobby-hour.com/electronics/resistorcalculator.php)
 
-## Which direction to read the colour bands?
+## Which direction to read the colour bands
 
 The tolerance band of 4 band resistors is often gold (±5%) or silver (±10%).  Gold and silver are not valid digit band colours, so finding that on the end shows which way to read the bands.
 
@@ -60,6 +62,7 @@ Higher tolerance resistors tend to be cheaper, so the lower numbered 'E' series 
 
 Sometimes there is no definitive way of directly telling from the colours.  A 5 band, 1K, 2% tolerance (E48 series) resistor is brown-black-black-brown-red (100x10<sup>1</sup> 2%).  Reading backwards, red-brown-black-black-brown would be 210x10<sup>0</sup> (210Ω) 1%.  A standard E96 series resistor value.  Time to get out the [[ohm meter|multimeter]].
 
-## Reference:
+## Reference
+
 * <http://www.hobby-hour.com/electronics/resistorcalculator.php>
 * <http://logwell.com/tech/components/resistor_values.html>

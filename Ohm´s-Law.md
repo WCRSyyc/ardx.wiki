@@ -1,5 +1,6 @@
-Relationship between voltage, current, and resistance in an electric circuit
-```
+# Relationship between voltage, current, and resistance in an electric circuit
+
+```tx
     V
 I = —
     R
