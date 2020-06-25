@@ -11,7 +11,7 @@ Different values of [resistor](https://en.wikipedia.org/wiki/Resistor) can look 
 ![axial resistor with grey body](https://wcrsyyc.github.io/ardx/img/resistor-grey-body.jpg)
 ![axial resistor with brown body](https://wcrsyyc.github.io/ardx/img/resistor-brown-body.jpg)
 
-The body colour can be ignored.  Only the cylindrical bands need to be considered to determine the value.
+Only the cylindrical bands need to be considered to determine the value.
 
 ## The standard resistor colour code table
 
